@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Gauri Selkar | Advanced Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+/* ===== Body & fonts ===== */
+body{
+  scroll-behavior:smooth;
+  font-family: 'Segoe UI', sans-serif;
+  position: relative;
+}
+
+/* ===== Hero Section ===== */
+.hero{
+  background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+  color:#4a0033;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg, rgba(255,255,255,0.15) 25%, transparent 25%, transparent 50%, rgba(255,255,255,0.15) 50%, rgba(255,255,255,0.15) 75%, transparent 75%, transparent);
+  background-size: 50px 50px;
+  top: -50%;
+  left: -50%;
+  animation: move 20s linear infinite;
+  z-index: 0;
+}
+@keyframes move{
+  0% {transform: rotate(0deg) translate(0,0);}
+  100% {transform: rotate(360deg) translate(0,0);}
+}
+
+/* ===== Section Colors ===== */
+.gradient-about{
+  background: linear-gradient(135deg,#a18cd1,#fbc2eb);
+  color:white;
+}
+.gradient-skills{
+  background: linear-gradient(135deg,#43cea2,#185a9d);
+  color:white;
+}
+.gradient-projects{
+  background: linear-gradient(135deg,#f7971e,#ffd200);
+}
+.gradient-contact{
+  background: linear-gradient(135deg,#232526,#414345);
+  color:white;
+}
+
+/* ===== Section titles ===== */
+.section-title{
+  font-weight:900;
+  letter-spacing:1px;
+}
+
+/* ===== Cards ===== */
+.card-adv{
+  border:none;
+  border-radius:18px;
+  transition:0.5s;
+}
+.card-adv:hover{
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* ===== Buttons ===== */
+.btn-hero{
+  transition: 0.3s;
+}
+.btn-hero:hover{
+  transform: scale(1.1);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* ===== Progress Bars ===== */
+.progress{
+  height:25px;
+  border-radius:12px;
+}
+.progress-bar{
+  font-weight:bold;
+  line-height:25px;
+}
+
+/* ===== Back to Top ===== */
+#backToTop{
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  display:none;
+  z-index:999;
+  font-size:1.5rem;
+  background:#ffc107;
+  border:none;
+  border-radius:50%;
+  width:50px;
+  height:50px;
+}
+</style>
+</head>
+<body>
+
+<!-- ===== Navbar ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-lg">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-warning" href="#">GauriPortfolio</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== Hero Section with Photo ===== -->
+<section id="home" class="hero text-center p-5" style="margin-top:56px;">
+  <div class="container position-relative" style="z-index:1;">
+    <!-- Profile Image -->
+    <img src="WhatsApp Image 2025-12-31 at 1.50.00 PM.jpeg" alt="Gauri Selkar" class="rounded-circle mb-3" style="width:150px; height:150px; object-fit:cover; border:4px solid white;">
+
+    <h1 class="display-1 fw-bold">Gauri Selkar</h1>
+    <p class="fs-3">Creative UI Developer & Data Enthusiast</p>
+    <p class="fs-5 mt-3">Passionate about designing beautiful, user-friendly and data-driven digital experiences</p>
+    <button class="btn btn-dark btn-lg mt-3 btn-hero">View My Portfolio</button>
+  </div>
+</section>
+
+<!-- ===== About Section with Photo ===== -->
+<section id="about" class="p-5 gradient-about">
+  <div class="container text-center">
+    <!-- Small Photo -->
+    <img src="WhatsApp Image 2025-12-31 at 1.50.00 PM.jpeg" alt="Gauri Selkar" class="rounded-circle mb-4" style="width:120px; height:120px; object-fit:cover; border:3px solid white;">
+
+    <h2 class="section-title">About Me</h2>
+    <p class="fs-5 mt-4 text-center">I am Gauri Selkar, a motivated and creative learner with a strong interest in web design, front-end development and data visualization. I enjoy transforming ideas into visually appealing and meaningful digital products.</p>
+    <p class="fs-5 text-center">I believe design is not just about looks but also about usability and clarity. My goal is to continuously improve my skills by working on real-world projects and gaining hands-on experience with modern technologies.</p>
+  </div>
+</section>
+
+<!-- ===== Skills ===== -->
+<section id="skills" class="p-5 gradient-skills">
+  <div class="container">
+    <h2 class="text-center section-title">Skills</h2>
+    <p class="fs-5 text-center mt-3">A combination of technical and creative design skills</p>
+
+    <div class="row mt-4">
+      <div class="col-md-6 mb-4">
+        <h5 class="text-white">UI Design</h5>
+        <div class="progress mb-3">
+          <div class="progress-bar bg-warning" style="width: 90%">90%</div>
+        </div>
+
+        <h5 class="text-white">HTML & CSS</h5>
+        <div class="progress mb-3">
+          <div class="progress-bar bg-danger" style="width: 95%">95%</div>
+        </div>
+
+        <h5 class="text-white">Bootstrap</h5>
+        <div class="progress mb-3">
+          <div class="progress-bar bg-success" style="width: 90%">90%</div>
+        </div>
+
+        <h5 class="text-white">Power BI</h5>
+        <div class="progress mb-3">
+          <div class="progress-bar bg-info" style="width: 75%">75%</div>
+        </div>
+      </div>
+
+      <div class="col-md-6 mb-4 text-center">
+        <div class="card p-4 shadow card-adv">
+          <i class="bi bi-brush fs-1 text-warning"></i>
+          <h5 class="mt-2 text-white">Creative Design</h5>
+          <p class="text-white">Designing visually appealing and user-friendly interfaces</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Experience ===== -->
+<section id="experience" class="p-5 bg-light">
+  <div class="container">
+    <h2 class="text-center section-title text-primary">Experience</h2>
+    <p class="fs-5 text-center mt-4">I have worked on multiple academic and personal projects including web development, UI design and data dashboards. These experiences helped me improve my skills and gain practical knowledge.</p>
+
+    <ul class="list-group fs-5 mt-4">
+      <li class="list-group-item">Developed multiple responsive websites with HTML, CSS, and Bootstrap</li>
+      <li class="list-group-item">Created mini dashboards in Power BI</li>
+      <li class="list-group-item">Participated in design workshops and coding competitions</li>
+      <li class="list-group-item">Improved layout, color consistency and user experience</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== Projects Carousel ===== -->
+<section id="projects" class="p-5 gradient-projects">
+  <div class="container">
+    <h2 class="text-center section-title">Projects</h2>
+    <p class="fs-5 text-center mt-3">Projects showing creativity, practical skills and learning journey</p>
+
+    <div id="projectsCarousel" class="carousel slide mt-4" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="card shadow card-adv p-4 text-center">
+            <h5>Creative Portfolio</h5>
+            <p>A colorful, responsive portfolio website using Bootstrap and gradients.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="card shadow card-adv p-4 text-center">
+            <h5>Event Landing Page</h5>
+            <p>Modern landing page designed for college events with attractive UI.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="card shadow card-adv p-4 text-center">
+            <h5>Mini Data Dashboard</h5>
+            <p>Interactive dashboard to visualize data using Power BI basics.</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#projectsCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#projectsCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section id="contact" class="p-5 gradient-contact">
+  <div class="container">
+    <h2 class="text-center section-title text-warning">Contact</h2>
+    <p class="fs-5 text-center mt-3">Feel free to reach out for collaborations, projects or learning opportunities</p>
+
+    <div class="row justify-content-center mt-4">
+      <div class="col-md-6">
+        <form>
+          <input type="text" class="form-control mb-3" placeholder="Your Name">
+          <input type="email" class="form-control mb-3" placeholder="Your Email">
+          <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+          <button class="btn btn-warning w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="bg-dark text-white text-center p-3">
+  <p class="mb-0">© 2025 Gauri Selkar | Advanced Colorful Portfolio</p>
+</footer>
+
+<!-- ===== Back to Top ===== -->
+<button id="backToTop" onclick="scrollToTop()"><i class="bi bi-arrow-up"></i></button>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// ===== Back to Top Button =====
+window.onscroll = function(){
+  let btn = document.getElementById("backToTop");
+  if(document.body.scrollTop > 300 || document.documentElement.scrollTop > 300){
+    btn.style.display = "block";
+  } else {
+    btn.style.display = "none";
+  }
+};
+function scrollToTop(){
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
